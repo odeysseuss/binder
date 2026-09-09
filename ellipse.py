@@ -2,7 +2,7 @@ from manim import *
 from numpy import *
 
 config.verbosity = "WARNING"
-config.background_color = "#111111"
+config.background_color = "#1d2021"
 
 colors = {
     "dark": "#1d2021",
@@ -20,8 +20,8 @@ class Ellipse(Scene):
 
         ellipse = axes.plot_parametric_curve(
             lambda t: array([
-                4 * cos(t), # x = a cos(t)
-                2 * sin(t), # y = a sin(t)
+                4 * cos(t),
+                2 * sin(t),
             ]),
             t_range = [0, 2 * PI],
             color = colors["purple"]

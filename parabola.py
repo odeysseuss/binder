@@ -2,7 +2,7 @@ from manim import *
 from numpy import *
 
 config.verbosity = "WARNING"
-config.background_color = "#111111"
+config.background_color = "#1d2021"
 
 colors = {
     "dark": "#1d2021",
@@ -18,8 +18,8 @@ class Parabola(Scene):
         axes = Axes(
             x_range = [-8, 8],
             y_range = [-8, 8],
+            axis_config={"color": colors["grey"]}
         )
-        axes.color= colors["grey"]
 
         # y^2 = 4ax (a = 2)
         parabola = axes.plot_parametric_curve(
