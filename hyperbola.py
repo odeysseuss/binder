@@ -42,8 +42,8 @@ class Hyperbola(Scene):
         hyperbola = VGroup(right_branch, left_branch)
 
         lines_data = [
-            ([-10, -5], [10, 5 ]),     # asymtote
-            ([-10, 5 ], [10, -5 ]),    # asymtote
+            ([-10, -5], [10, 5 ]),     # asymptote
+            ([-10, 5 ], [10, -5 ]),    # asymptote
             ([6, 2.3 ], [6, -2.3 ]),   # latus rectum
             ([-6, 2.3 ], [-6, -2.3 ]), # latus rectum
             ([2, 4 ], [2, -4 ]),       # directrix
